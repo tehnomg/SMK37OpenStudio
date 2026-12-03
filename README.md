@@ -32,7 +32,7 @@ Factory-firmware control is **not** assumed to be available merely because gener
 - **M3 — Verified Device Workflows:** add only controls supported by captured or documented protocol evidence.
 - **M4 — Android:** evaluate and implement the Android connection path after Windows validation.
 
-See [docs/ROADMAP.md](docs/ROADMAP.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and [docs/SAFETY.md](docs/SAFETY.md).
+See [docs/ROADMAP.md](docs/ROADMAP.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/SAFETY.md](docs/SAFETY.md), and the [reference device profile](docs/DEVICE_PROFILE.md).
 
 ## Repository layout
 
